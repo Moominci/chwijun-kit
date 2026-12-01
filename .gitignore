@@ -1,0 +1,15 @@
+build/
+dist/
+__pycache__/
+*.pyc
+.omc/
+node_modules/
+*.zip
+.forbidden.local
+.env
+.env.*
+.DS_Store
+bun.lock
+bun.lockb
+overlay/
+upstream.lock

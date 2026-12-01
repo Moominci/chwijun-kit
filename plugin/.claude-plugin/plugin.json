@@ -1,0 +1,17 @@
+{
+  "name": "chwijun-kit",
+  "displayName": "한국 취업 도우미",
+  "version": "0.4.0",
+  "description": "한국 채용 포털(잡코리아·고용24·freehire, 사람인 등은 웹 검색 결과 링크만)에서 공고를 찾고, 내 프로필 기준으로 적합도를 매기고, 문항형 자기소개서·경력기술서 초안과 면접 준비, 지원 현황 관리를 돕습니다. 개인 데이터는 연결한 작업 폴더에만 저장됩니다.",
+  "author": {
+    "name": "Moominci"
+  },
+  "license": "MIT",
+  "keywords": [
+    "job-search",
+    "korea",
+    "채용",
+    "자기소개서",
+    "취업"
+  ]
+}

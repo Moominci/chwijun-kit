@@ -1,0 +1,22 @@
+{
+  "name": "chwijun-kit",
+  "description": "한국 채용 공고 탐색·적합도 평가·자기소개서 초안·면접 준비를 돕는 개인 구직용 Claude 플러그인",
+  "owner": {
+    "name": "Moominci",
+    "url": "https://github.com/Moominci"
+  },
+  "plugins": [
+    {
+      "name": "chwijun-kit",
+      "description": "한국 채용 포털(잡코리아·고용24·freehire)에서 공고를 찾고, 적합도 평가, 문항형 자기소개서·경력기술서 초안, 면접 준비를 돕습니다. 개인 구직 목적 전용.",
+      "version": "0.4.0",
+      "license": "MIT",
+      "category": "productivity",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/Moominci/chwijun-kit/releases/download/v0.4.0/chwijun-kit-0.4.0.zip",
+        "sha256": "2dccc1205bf12b01b56e6a5f2920098b14d74318ed38c89b7256c95faf96101e"
+      }
+    }
+  ]
+}

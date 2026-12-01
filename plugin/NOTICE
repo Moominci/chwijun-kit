@@ -1,0 +1,44 @@
+chwijun-kit
+===========
+
+작성자: Moominci (GitHub, https://github.com/Moominci/chwijun-kit)
+
+이 플러그인은 Mads Lorentzen과 기여자들의 ai-job-search를 바탕으로 Moominci가 한국 채용 시장에 맞게 고치고
+Claude 플러그인으로 묶은 것입니다. 원본은 MIT License입니다.
+- 원본 저장소: https://github.com/MadsLorentzen/ai-job-search
+  (현재 https://github.com/ai-job-search-dev/ai-job-search 로 이전되어 연결됩니다)
+- Copyright (c) 2026 Mads Lorentzen
+
+freehire 검색 CLI는 ai-job-search-dev/community-portals 저장소의 portals/global/freehire-search에서 가져와 고친 것입니다.
+- 저장소: https://github.com/ai-job-search-dev/community-portals (MIT License)
+- Copyright (c) 2026 Mads Lorentzen and the community-portals contributors
+
+MIT 라이선스 전문과 위 저작권 고지는 LICENSE에 그대로 유지합니다.
+
+원본에서 가져온 것
+- Python 도구 7개: fetch_page, job_key, posting_guard, rank_state, robots_check, scrape_state, page_decode
+  (한국 시장에 맞게 일부 고침)
+- 원본 테스트(tests/upstream)
+- freehire 검색 CLI (community-portals 기여 코드)
+- 지원서 작성·면접 준비·역량 갭 분석의 작업 흐름
+
+한국화하며 새로 만든 것
+- char_count.py (글자수 측정)
+- 고용24·잡코리아 검색 CLI
+- 한국 시장 규칙(문항형 자기소개서, 글자수, 신입/경력 트랙 등)
+- Cowork용 작업공간 구조와 보안 hook
+
+검색 CLI를 넣지 않은 포털
+- 사람인·점핏: 사람인 기업회원 약관 제23조 ③이 자동 수집을 금지하고, 점핏은 문서로 공개되지 않은 내부 API를 쓰기 때문에
+  CLI를 넣지 않았습니다.
+- 캐치·LinkedIn·원티드·리멤버: 이용약관이 자동 수집을 금지해, 웹 검색 결과의 링크와 요약만 쓰고 페이지는 열지 않습니다
+  (보안 hook이 이 사이트로 가는 WebFetch와 Bash의 curl·wget 요청을 막고, fetch_page.py도 이 사이트를 거부합니다. hook은 1차 방어선이라 다른 HTTP 도구까지 모두 막지는 못합니다).
+- 사람인·점핏 포함 이 여섯 곳은 웹 검색 결과 링크만 쓰고 페이지는 열지 않습니다.
+
+포털 이용 주의
+포털 검색 CLI(잡코리아·고용24·freehire)는 각 사이트의 공개 페이지 또는 공개 API를 읽습니다. 사이트 이용약관에 따라
+개인 구직 목적으로만, 요청량을 적게 유지해 사용하세요. 상업적 이용·대량 수집·검색 결과 재배포는 하지 마세요.
+이 플러그인은 어느 포털과도 제휴 관계가 없으며, 약관과 robots.txt를 지킬 책임은 사용자에게 있습니다.
+잡코리아는 개인회원 이용약관(https://www.jobkorea.co.kr/Text/Promise.asp) 제18조 ④(정보 복제·제3자 제공 금지)가 있고, 잡코리아 공고 대량 수집에 관한 소송
+(서울고법 2016나2019365)에서 보도에 따르면 대법원 2017다224395 판결이 이를 유지했습니다. 따라서 본인 구직에만, 적은 요청으로
+쓰고 검색 결과·공고 본문을 다른 곳에 옮기지 마세요. 이 문서는 법률 자문이 아닙니다.
