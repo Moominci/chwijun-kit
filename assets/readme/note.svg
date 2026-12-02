@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 210" width="820" height="210" role="img" aria-labelledby="t">
+<title id="t">당신의 스펙이 부족한 게 아니라, 괜찮은 채용공고가 없을 뿐입니다</title>
+<style>
+svg{font-family:Pretendard,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif}
+.shadow{fill:#000000;opacity:.12}
+.note{fill:#BFE3FA}
+.tape{fill:#FFFFFF;opacity:.55;stroke:#8FBCD9;stroke-width:1}
+.t1{fill:#2F5872;font-size:22px;text-anchor:middle}
+.t2{fill:#0F2E44;font-size:25px;font-weight:800;text-anchor:middle}
+</style>
+<g transform="rotate(-1.6 410 110)">
+  <rect class="shadow" x="156" y="40" width="520" height="150" rx="4"/>
+  <rect class="note" x="150" y="32" width="520" height="150" rx="4"/>
+  <rect class="tape" x="355" y="18" width="110" height="30" rx="3" transform="rotate(3 410 33)"/>
+  <text class="t1" x="410" y="100">당신의 스펙이 부족한 게 아니라,</text>
+  <text class="t2" x="410" y="142">괜찮은 채용공고가 없을 뿐입니다</text>
+</g>
+</svg>

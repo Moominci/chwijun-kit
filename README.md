@@ -1,37 +1,35 @@
-# chwijun-kit (한국 취업 도우미)
+<p align="center">
+  <img src="assets/readme/banner.svg" width="820" alt="자소서 쓰다 현타 올 때, 공고 뒤지다 지칠 때. chwijun-kit이 도와드릴게요">
+</p>
+<p align="center">
+  <img src="assets/readme/note.svg" width="620" alt="당신의 스펙이 부족한 게 아니라, 괜찮은 채용공고가 없을 뿐입니다">
+</p>
 
-한국 채용 포털에서 공고를 찾고, 내 프로필 기준으로 적합도를 매기고, 문항형 자기소개서·경력기술서 초안과 면접 준비를 돕는 Claude 플러그인입니다. **개인 구직 목적 전용**이며 어느 포털과도 제휴 관계가 없습니다. 라이선스는 MIT입니다.
+<p align="center">
+공고 찾느라 하루가 다 가는 게 싫어서 만들었고, 같이 고생하는 친구들과 나누려고 공개했어요.<br>
+여러 채용 포털을 돌며 나한테 맞는 공고를 추려 주고, 자소서와 면접 준비까지 옆에서 같이 해요.<br>
+지원에 쓰는 에너지는 줄이고, 진짜 중요한 준비에 집중해 보세요.
+</p>
 
-## 설치
+---
 
-Claude Code에서 아래 두 줄을 차례로 실행합니다.
+### 설치
+
+Claude Code에서 아래 두 줄을 차례로 실행하세요.
 
 ```
 /plugin marketplace add Moominci/chwijun-kit
 /plugin install chwijun-kit@chwijun-kit
 ```
 
-Claude Desktop Cowork에서는 [Releases](https://github.com/Moominci/chwijun-kit/releases)의 `chwijun-kit-<버전>.zip`을 받아 압축을 풀지 않은 채 **Customize → Plugins → Add → Upload plugin**으로 올립니다.
+Claude Desktop(Cowork)에서는 [Releases](https://github.com/Moominci/chwijun-kit/releases)의 `chwijun-kit-<버전>.zip`을 받아 압축을 풀지 않은 채 **Customize → Plugins → Add → Upload plugin**으로 올려요.
 
-## 사용법·포털·이용 주의
+### 더 알아보기
 
-명령, 작업 순서, 포털별 방식(잡코리아·고용24·freehire는 CLI, 사람인·점핏·캐치·LinkedIn·원티드·리멤버는 웹 검색 링크만), 약관 관련 이용 주의, 포털 운영자용 삭제·수정 요청 방법은 [plugin/README.md](plugin/README.md)에 있습니다. 설치 전에 "이용 주의" 절을 읽어 주세요.
+- 사용법, 지원 포털, 이용 주의는 [plugin/README.md](plugin/README.md)에 있어요. 설치 전에 **"이용 주의"** 절은 꼭 읽어 주세요.
+- 개인 구직 목적 전용이며, 어느 채용 포털과도 제휴 관계가 없어요.
+- 포털 운영자·권리자는 [포털 삭제·수정 요청](https://github.com/Moominci/chwijun-kit/issues/new?template=portal-request.md)으로 알려 주세요.
 
-포털 운영자·권리자는 [포털 삭제·수정 요청](https://github.com/Moominci/chwijun-kit/issues/new?template=portal-request.md)으로 알려 주세요.
+### 출처와 라이선스
 
-## 저장소 구조
-
-| 경로 | 내용 |
-|---|---|
-| `plugin/` | 직접 작성한 플러그인 파일(스킬, 에이전트, hook, 문서) |
-| `src/tools/` | 공통 Python 도구 |
-| `src/cli/` | 포털 검색 CLI 소스(TypeScript) |
-| `shared/references/` | 스킬이 함께 쓰는 참고 문서 |
-| `build.py` | CLI를 묶고 `dist/`에 플러그인 폴더와 zip을 만드는 빌드 스크립트 |
-| `tests/` | 테스트 |
-
-빌드: `python3 build.py` (CLI를 묶을 때 bun이 필요합니다. 사용자는 node와 python3만 있으면 됩니다.) 릴리스 zip은 같은 입력이면 Windows와 WSL에서 만들어도 바이트가 같아(sha256이 같음), `build.py`가 그 sha256을 `.claude-plugin/marketplace.json`에 기록합니다.
-
-## 출처와 라이선스
-
-[ai-job-search](https://github.com/ai-job-search-dev/ai-job-search)(MIT)를 바탕으로 한국 시장에 맞게 고쳤습니다. 자세한 내용은 [plugin/NOTICE](plugin/NOTICE)와 [LICENSE](LICENSE)를 보세요.
+[ai-job-search](https://github.com/ai-job-search-dev/ai-job-search)(MIT)를 바탕으로 한국 시장에 맞게 고쳤어요. 자세한 내용은 [plugin/NOTICE](plugin/NOTICE)와 [LICENSE](LICENSE)를 보세요.

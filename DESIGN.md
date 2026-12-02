@@ -88,3 +88,17 @@ src/cli/<portal>/            # 빌드할 때 <portal>.mjs 로 번들해 7개 스
 - 원본의 다른 파일 경로(`tools/...`, `.claude/commands/...`, `cv/...`, `cover_letters/...`, `CLAUDE.md`)를 그대로 남기지 않는다. LaTeX·PDF·ATS 검증 단계는 뺀다.
 - **개인 정보 금지:** 원 작성자의 이름, 회사, 학교, 연봉, 거주지, 이메일, 특정 지원 이력, 개인 결정 기록을 넣지 않는다. 예시가 필요하면 가상의 인물(예: "박서연, 산업공학 학사, 데이터 분석 3년")을 쓴다. `scripts/privacy_scan.py`의 일반 검사(이메일·홈 경로·`.omc` 경로·UUID)와 로컬 전용 `.forbidden.local`의 개인 금지어 검사를 `build.py`가 dist와 공개할 소스 파일(git이 무시하는 파일을 뺀 저장소 파일)에 돌려 마지막으로 막는다.
 - 원본 저작권: MIT. NOTICE와 LICENSE에 원저작자(Mads Lorentzen)와 플러그인 작성자(Moominci)를 함께 적는다. 스킬 본문에는 저작권 문구를 넣지 않는다.
+
+## 저장소 구조
+
+| 경로 | 내용 |
+|---|---|
+| `plugin/` | 직접 작성한 플러그인 파일(스킬, 에이전트, hook, 문서) |
+| `src/tools/` | 공통 Python 도구 |
+| `src/cli/` | 포털 검색 CLI 소스(TypeScript) |
+| `shared/references/` | 스킬이 함께 쓰는 참고 문서 |
+| `assets/readme/` | 루트 README의 배너·메모 그림(SVG). 플러그인 zip에는 들어가지 않는다 |
+| `build.py` | CLI를 묶고 `dist/`에 플러그인 폴더와 zip을 만드는 빌드 스크립트 |
+| `tests/` | 테스트 |
+
+빌드: `python3 build.py` (CLI를 묶을 때 bun이 필요하다. 사용자는 node와 python3만 있으면 된다.) 릴리스 zip은 같은 입력이면 Windows와 WSL에서 만들어도 바이트가 같아(sha256이 같음), `build.py`가 그 sha256을 `.claude-plugin/marketplace.json`에 기록한다.

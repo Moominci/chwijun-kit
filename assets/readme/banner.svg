@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 220" width="820" height="220" role="img" aria-labelledby="t d">
+<title id="t">chwijun-kit</title>
+<desc id="d">자소서 쓰다 현타 올 때, 공고 뒤지다 지칠 때. chwijun-kit이 도와드릴게요</desc>
+<style>
+svg{--card:#F6F8FA;--line:#D8DEE4;--muted:#59636E;--strong:#1F2328;--mark:#F2B233;
+font-family:Pretendard,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif}
+@media (prefers-color-scheme:dark){svg{--card:#161B22;--line:#30363D;--muted:#9198A1;--strong:#E6EDF3;--mark:#E3A62A}}
+.card{fill:var(--card);stroke:var(--line);stroke-width:1.5}
+.l1{fill:var(--muted);font-size:24px;text-anchor:middle;animation:rise .6s ease-out .2s backwards}
+.l2{fill:var(--strong);font-size:34px;font-weight:800;text-anchor:middle;animation:rise .6s ease-out 1.2s backwards}
+.l1,.l2{transform-box:fill-box}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect class="card" x="10" y="10" width="800" height="200" rx="20"/>
+<text class="l1" x="410" y="88">자소서 쓰다 현타 올 때, 공고 뒤지다 지칠 때</text>
+<text class="l2" x="410" y="152">chwijun-kit이 도와드릴게요</text>
+</svg>
